@@ -1,0 +1,152 @@
+# STM32 Build outputs
+*.o
+*.obj
+*.elf
+*.map
+*.list
+*.hex
+*.bin
+*.axf
+*.out
+*.app
+
+# Debug information
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Build directories
+Debug/
+Release/
+**/Debug/
+**/Release/
+
+# STM32CubeIDE specific
+.metadata/
+.settings/
+.project
+.cproject
+.classpath
+RemoteSystemsTempFiles/
+
+# Eclipse CDT-specific
+.autotools
+.cproject
+.metadata
+.project
+.pydevproject
+.settings/
+
+# IAR ARM Workbench
+*.eww
+*.ewt
+*.ewd
+*.ewp
+*.dep
+*.d
+*.i
+*.dni
+*.wsdt
+*.dbgdt
+*.wsdt
+*.debuggee
+*.debuggee.xcscheme
+Debug/
+Release/
+settings/
+*.custom_argvars
+
+# Keil uVision
+*.uvopt
+*.uvproj
+*.uvgui.*
+*.tmp
+*.bak
+*.dep
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.dis
+*.lnp
+*.build_log.htm
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*~
+*.swp
+*.swo
+*tmp*
+temp/
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Backup files
+*.orig
+*.rej
+*.bak
+*~
+
+# Log files
+*.log
+
+# Generated files
+**/*_generated*
+
+# STM32CubeMX generated files
+Drivers/STM32H7xx_HAL_Driver/
+Drivers/CMSIS/
+!Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_conf.h
+!Drivers/BSP/
+
+# Keep custom driver files
+!Drivers/BSP/STM32H7xx_Nucleo/
+
+# IDE workspace files
+*.workspace
+
+# Compilation database
+compile_commands.json
